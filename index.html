@@ -1,11 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>tqmane — iOS / Android Developer</title>
-    <meta name="description" content="tqmane - iOS / Android Developer based in Tokyo.">
+    <meta name="description" content="東京を拠点に iOS / Android アプリを個人開発している tqmane のポートフォリオ。">
     <meta name="theme-color" content="#f4f2ed">
+    <link rel="icon" href="assets/images/icon.jpg">
+    <link rel="apple-touch-icon" href="assets/images/icon.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="tqmane — iOS / Android Developer">
+    <meta property="og:description" content="東京を拠点に iOS / Android アプリを個人開発している tqmane のポートフォリオ。">
+    <meta property="og:image" content="https://tqmane.github.io/assets/images/icon.jpg">
+    <meta name="twitter:card" content="summary">
     <script>
         // Set theme before first paint (no FOUC)
         (function () {
@@ -30,55 +37,58 @@
 
     <!-- Header -->
     <header class="site-head">
-        <a href="#" class="wordmark">tqmane</a>
-        <span class="head-clock mono"><span class="clock-city">Tokyo</span> <span class="js-clock">--:--:--</span> JST</span>
+        <a href="#top" class="wordmark">tqmane</a>
+        <span class="head-clock mono"><span class="clock-city">Tokyo</span> <span class="js-clock">--:--:--</span></span>
         <nav class="head-nav mono">
             <a href="#works" data-i18n="nav_works">Works</a>
             <a href="#about" data-i18n="nav_about">About</a>
+            <a href="#contact" data-i18n="nav_contact">Contact</a>
         </nav>
         <button class="theme-toggle mono js-theme" aria-label="Toggle color theme">[--]</button>
         <div class="head-lang mono">
-            <button class="lang-item active" data-lang="ja">JA</button>
+            <button class="lang-item" data-lang="ja">JA</button>
             <button class="lang-item" data-lang="en">EN</button>
             <button class="lang-item" data-lang="ko">KO</button>
             <button class="lang-item" data-lang="zh">ZH</button>
         </div>
     </header>
 
-    <main>
+    <main id="top">
 
         <!-- Hero -->
         <section class="hero">
-            <div class="hero-top reveal">
-                <div class="hero-id">
-                    <img src="assets/images/icon.jpg" alt="tqmane" class="hero-avatar">
-                    <span class="hero-name">tqmane</span>
-                </div>
-                <p class="hero-intro" data-i18n="hero_desc">A 17-year-old iOS / Android developer based in Tokyo, building apps I find fun and useful.</p>
+            <div class="hero-rule mono reveal">
+                <span data-i18n="hero_loc">東京</span>
+                <span>2026</span>
             </div>
-            <span class="hero-kicker mono reveal">// portfolio — 2026</span>
             <h1 class="hero-title">
                 <span class="hero-l1 reveal d1">iOS &amp; Android</span>
                 <span class="hero-l2 reveal d2"><em>Developer</em></span>
             </h1>
             <div class="hero-foot mono reveal d3">
-                <span data-i18n="hero_loc">Based in Tokyo, Japan</span>
-                <span class="hero-scroll" data-i18n="hero_scroll">(Scroll)</span>
+                <div class="hero-id">
+                    <img src="assets/images/icon.jpg" alt="" class="hero-avatar">
+                    <span class="hero-name">tqmane</span>
+                </div>
+                <div class="hero-foot-end">
+                    <span data-i18n="hero_count">6 プロジェクト</span>
+                    <a href="#works" class="hero-scroll" data-i18n="hero_scroll">Scroll</a>
+                </div>
             </div>
         </section>
 
         <!-- Works -->
         <section class="works" id="works">
             <div class="sec-head reveal">
-                <h2 class="mono"><span class="sec-no">01</span><span class="sec-sep">/</span><span data-i18n="works_label">Selected Works</span> <sup>(4)</sup></h2>
+                <h2 class="mono"><span class="sec-no">01</span><span class="sec-sep">/</span><span data-i18n="works_label">Selected Works</span> <sup>(6)</sup></h2>
             </div>
             <ul class="work-list">
 
                 <!-- 001 FilmSims -->
                 <li class="work work--full reveal">
-                    <a href="https://tqmane.github.io/film_sims_web/" target="_blank" rel="noopener noreferrer">
+                    <a href="https://film-sims.tqmane.dev/" target="_blank" rel="noopener noreferrer">
                         <figure class="work-fig">
-                            <img src="pictures/Filmsims.png" alt="FilmSims" loading="lazy">
+                            <img src="pictures/Filmsims.png" alt="FilmSims" loading="lazy" width="1780" height="1170">
                         </figure>
                         <div class="work-cap">
                             <span class="work-no mono">001</span>
@@ -86,15 +96,15 @@
                             <span class="work-tags mono">iOS · Android</span>
                             <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
                         </div>
-                        <p class="work-desc" data-i18n="proj_filmsims_desc">A film simulation app with rich presets and GPU-accelerated processing. Analog vibes for your phone photos.</p>
+                        <p class="work-desc" data-i18n="proj_filmsims_desc">名機やスマートフォン由来のルックをワンタップで適用できるフィルムシミュレーションアプリ。グレイン、透かし、露出調整まで1画面で完結します。</p>
                     </a>
                 </li>
 
                 <!-- 002 iMons -->
-                <li class="work work--half reveal">
-                    <a href="https://tqmane.github.io/iMons_web/" target="_blank" rel="noopener noreferrer">
+                <li class="work work--full reveal">
+                    <a href="https://imons-android.tqmane.dev/" target="_blank" rel="noopener noreferrer">
                         <figure class="work-fig">
-                            <img src="pictures/iMons.png" alt="iMons" loading="lazy">
+                            <img src="pictures/iMons.png" alt="iMons" loading="lazy" width="1756" height="1017">
                         </figure>
                         <div class="work-cap">
                             <span class="work-no mono">002</span>
@@ -102,12 +112,12 @@
                             <span class="work-tags mono">Android</span>
                             <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
                         </div>
-                        <p class="work-desc" data-i18n="proj_imons_desc">An Android app unifying 6 Twitter video sites. Search, rankings, downloads, and bookmark management in one place.</p>
+                        <p class="work-desc" data-i18n="proj_imons_desc">monsnode をはじめ 10 の Twitter 動画保存サイトに対応した Android アプリ。ランキングとフィードを広告なしで横断し、そのまま保存できます。</p>
                     </a>
                 </li>
 
                 <!-- 003 HyperOS Apps Port -->
-                <li class="work work--half reveal d1">
+                <li class="work work--half reveal">
                     <a href="https://www.opendesktop.org/p/2350582/" target="_blank" rel="noopener noreferrer">
                         <figure class="work-fig">
                             <img src="pictures/HyperOS.png" alt="HyperOS Apps Port" loading="lazy">
@@ -118,12 +128,12 @@
                             <span class="work-tags mono">Android</span>
                             <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
                         </div>
-                        <p class="work-desc" data-i18n="proj_hyperos_desc">Porting Xiaomi HyperOS 3 system apps to other devices while preserving original functionality.</p>
+                        <p class="work-desc" data-i18n="proj_hyperos_desc">Xiaomi HyperOS 3 のシステムアプリを他社デバイスへ移植。依存関係を解きほぐし、元の動作を保ったまま動かします。</p>
                     </a>
                 </li>
 
                 <!-- 004 BeastLocator -->
-                <li class="work work--full reveal">
+                <li class="work work--half reveal d1">
                     <a href="https://github.com/tqmane/BeastLocator_ios" target="_blank" rel="noopener noreferrer">
                         <figure class="work-fig">
                             <img src="pictures/BeastLocator.png" alt="BeastLocator" loading="lazy">
@@ -134,8 +144,66 @@
                             <span class="work-tags mono">iOS</span>
                             <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
                         </div>
-                        <p class="work-desc" data-i18n="proj_beast_desc">An iOS app that shows real-time direction and distance to the legendary Beast Mansion. Widget &amp; Live Activity support.</p>
+                        <p class="work-desc" data-i18n="proj_beast_desc">Android 版を iOS へ移植したロケーターアプリ。方角と距離をリアルタイムに表示し、ウィジェットと Live Activity に対応します。</p>
                     </a>
+                </li>
+
+                <!-- 005 Custom ROM Builds -->
+                <li class="work work--half work--text reveal">
+                    <div class="work-cap">
+                        <span class="work-no mono">005</span>
+                        <h3 class="work-title" data-i18n="proj_rom_title">Custom ROM Builds</h3>
+                        <span class="work-tags mono">Android</span>
+                    </div>
+                    <ul class="build-list mono">
+                        <li>
+                            <a href="https://github.com/tamanegi-mogumogu/LineageOS/releases" target="_blank" rel="noopener noreferrer">
+                                <span class="build-name">LineageOS 20.0</span>
+                                <span class="build-dev">Galaxy S9 <span class="build-code">starqltechn</span></span>
+                                <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/tamanegi-mogumogu/LineageOS/releases" target="_blank" rel="noopener noreferrer">
+                                <span class="build-name">LineageOS 18.1</span>
+                                <span class="build-dev">LeEco Le2 <span class="build-code">s2</span></span>
+                                <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/tamanegi-mogumogu/ROM-built-by-Tqmane/releases" target="_blank" rel="noopener noreferrer">
+                                <span class="build-name">DerpFest 13</span>
+                                <span class="build-dev">Galaxy S9 <span class="build-code">starqltedcm</span></span>
+                                <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/tamanegi-mogumogu/ROM-built-by-Tqmane/releases" target="_blank" rel="noopener noreferrer">
+                                <span class="build-name">PixelExperience+ 13</span>
+                                <span class="build-dev">Galaxy S9 <span class="build-code">starqltechn</span></span>
+                                <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <!-- 006 Custom Kernels -->
+                <li class="work work--half work--text reveal d1">
+                    <div class="work-cap">
+                        <span class="work-no mono">006</span>
+                        <h3 class="work-title" data-i18n="proj_kernel_title">Custom Kernels</h3>
+                        <span class="work-tags mono">Android</span>
+                    </div>
+                    <ul class="build-list mono">
+                        <li>
+                            <a href="https://github.com/tqmane/Kernels/releases" target="_blank" rel="noopener noreferrer">
+                                <span class="build-name">SukiSU Ultra v4.1.3</span>
+                                <span class="build-dev">OnePlus 9 Pro <span class="build-code">lemonadep</span></span>
+                                <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </a>
+                        </li>
+                    </ul>
+                    <p class="build-note mono" data-i18n="kernel_note">OxygenOS 16 / ColorOS 16 / RealmeUI 7.0</p>
                 </li>
 
             </ul>
@@ -146,41 +214,42 @@
             <div class="sec-head reveal">
                 <h2 class="mono"><span class="sec-no">02</span><span class="sec-sep">/</span><span data-i18n="about_label">About</span></h2>
             </div>
-            <div class="about-body">
-                <p class="about-text reveal" data-i18n="about_text">I'm a 17-year-old developer based in Tokyo, building iOS and Android apps I find fun and useful — with attention to every detail.</p>
-                <dl class="meta reveal d1">
-                    <div class="meta-row">
-                        <dt class="mono" data-i18n="label_location">Location</dt>
-                        <dd data-i18n="val_location">Tokyo, Japan</dd>
-                    </div>
-                    <div class="meta-row">
-                        <dt class="mono" data-i18n="label_age">Age</dt>
-                        <dd data-i18n="val_age">17</dd>
-                    </div>
-                    <div class="meta-row">
-                        <dt class="mono" data-i18n="label_heritage">Heritage</dt>
-                        <dd data-i18n="val_heritage">Japanese &amp; Korean</dd>
-                    </div>
-                    <div class="meta-row">
-                        <dt class="mono" data-i18n="label_focus">Focus</dt>
-                        <dd data-i18n="val_focus">iOS / Android Apps</dd>
-                    </div>
-                </dl>
-            </div>
+            <dl class="meta reveal">
+                <div class="meta-row">
+                    <dt class="mono" data-i18n="label_location">Location</dt>
+                    <dd data-i18n="val_location">東京</dd>
+                </div>
+                <div class="meta-row">
+                    <dt class="mono" data-i18n="label_age">Age</dt>
+                    <dd data-i18n="val_age">18歳</dd>
+                </div>
+                <div class="meta-row">
+                    <dt class="mono" data-i18n="label_heritage">Heritage</dt>
+                    <dd data-i18n="val_heritage">日韓ハーフ</dd>
+                </div>
+                <div class="meta-row">
+                    <dt class="mono" data-i18n="label_stack">Stack</dt>
+                    <dd data-i18n="val_stack">Swift · SwiftUI / Kotlin · Compose</dd>
+                </div>
+                <div class="meta-row">
+                    <dt class="mono" data-i18n="label_focus">Focus</dt>
+                    <dd data-i18n="val_focus">iOS / Android アプリ · カスタム ROM / カーネル</dd>
+                </div>
+            </dl>
         </section>
 
         <!-- Contact -->
-        <section class="contact">
+        <section class="contact" id="contact">
             <div class="sec-head reveal">
                 <h2 class="mono"><span class="sec-no">03</span><span class="sec-sep">/</span><span data-i18n="contact_label">Elsewhere</span></h2>
             </div>
             <div class="contact-list reveal">
-                <a href="https://github.com/tqmane" target="_blank" rel="noopener noreferrer" class="contact-row">
+                <a href="https://github.com/tqmane" target="_blank" rel="noopener noreferrer me" class="contact-row">
                     <span>GitHub</span>
                     <span class="contact-handle mono">@tqmane</span>
                     <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
                 </a>
-                <a href="https://x.com/t2aman1e" target="_blank" rel="noopener noreferrer" class="contact-row">
+                <a href="https://x.com/t2aman1e" target="_blank" rel="noopener noreferrer me" class="contact-row">
                     <span>X / Twitter</span>
                     <span class="contact-handle mono">@t2aman1e</span>
                     <svg class="work-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M9 7h8v8"/></svg>
@@ -194,8 +263,8 @@
     <footer class="footer">
         <div class="footer-fine mono">
             <span data-i18n="footer_copy">© 2026 tqmane</span>
-            <span class="footer-clock"><span class="clock-city">Tokyo</span> <span class="js-clock">--:--:--</span> JST</span>
-            <span data-i18n="footer_credit">No frameworks — vanilla HTML / CSS / JS</span>
+            <span class="footer-domain">tqmane.dev</span>
+            <a href="#top" data-i18n="footer_top">Back to top</a>
         </div>
         <div class="footer-giant" aria-hidden="true">tqmane</div>
     </footer>
